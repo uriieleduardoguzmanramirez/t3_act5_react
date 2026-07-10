@@ -52,6 +52,8 @@ El componente ListaTareas.jsx muestra una lista de tareas usando un arreglo y el
 El archivo App.jsx es el componente principal de la aplicación. Aquí se importan y se muestran todos los componentes creados.
 
 ---
+<img width="1120" height="553" alt="image" src="https://github.com/user-attachments/assets/0c76cc60-df6d-4242-95f4-9144cba90fad" />
+
 
 ### Conclusión
 Esta práctica me sirvió bastante para entender cómo funciona realmente React en comparación con el HTML y JavaScript tradicionales. Al principio cuesta un poco acostumbrarse a dividir todo en componentes y entender cómo manejar el estado con `useState`.
